@@ -48,7 +48,7 @@ Your code must include the following:
 - you should make use of a **search** or **sort** algorithm at least once
 - your user should have the option to download output to a txt file (using [zyBooks 9.7](https://learn.zybooks.com/zybook/CUNYCSC10300BlountSpring2026/chapter/9/section/7))
 - you may need to research some new methods in order to solve these problems - make sure to [cite your sources](https://github.com/mab253/cpp_fall26/blob/main/ai-citations.md)!
-- you should start this research with [this page](https://catsai.agency/en/learn/llm/4) for context and ideas
+- you should start this research with [this page](https://catsai.agency/en/learn/llm/4) for context - what are bigrams, why does counting them matter? etc.
 - i also recommend [this video](https://www.youtube.com/watch?v=KZeIEiBrT_w) - fascinating history, relating to word prediction models esp. starting at min. 25
 
 *note that the goal of this project is to use principles we have learned _in this class_ to develop this counting + prediction machine ... NOT going off to find a library where someone else has already done the work of a language model! You won't need to download anything or go through any actual training cycles to build this. If you have any questions about the boundaries here, please ask me via the Discord!

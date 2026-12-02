@@ -44,7 +44,7 @@ Your code must include the following:
 - write at least 10 functions outside of `main` to perform your tasks
 - after your user input prompt, your program should generate the next 50 words
 - your "training text" (also known as a _corpus_, a body of text) should be a document of at least 1500 words; this can be your own words, or a found (cited) text 
-- your program should use `rand()` so that the output is not the same for every prompt
+- your program should use `rand()` so that the output is not the same for every prompt (remember `temperature` from an earlier lab?)
 - you should make use of a **search** or **sort** algorithm at least once
 - your user should have the option to download output to a txt file (using [zyBooks 9.7](https://learn.zybooks.com/zybook/CUNYCSC10300BlountSpring2026/chapter/9/section/7))
 - you may need to research some new methods in order to solve these problems - make sure to [cite your sources](https://github.com/mab253/cpp_fall26/blob/main/ai-citations.md)!
@@ -53,7 +53,7 @@ Your code must include the following:
 
 *note that the goal of this project is to use principles we have learned _in this class_ to develop this counting + prediction machine ... NOT going off to find a library where someone else has already done the work of a language model! You won't need to download anything, make any "neural network," or go through any actual training cycles to build this. If you have any questions about the boundaries here, please ask me via the Discord!
 
-Your output text does not need to be 100% sensible English (it probably will not be) - but how can you make choices that affect the "vibe" of the output? Creativity and any added features here will be rewarded!
+Your output text does not need to be 100% sensible English (it probably will not be) - but how can you make choices that affect the quality or the "vibe" of the output? Creativity and any added features here will be rewarded!
 
 ## Your Own Design
 

@@ -51,7 +51,7 @@ Your code must include the following:
 - you should start this research with [this page](https://catsai.agency/en/learn/llm/4) for context - what are bigrams, why does counting them matter? etc.
 - i also recommend [this video](https://www.youtube.com/watch?v=KZeIEiBrT_w) - fascinating history, relating to word prediction models esp. starting at min. 25
 
-*note that the goal of this project is to use principles we have learned _in this class_ to develop this counting + prediction machine ... NOT going off to find a library where someone else has already done the work of a language model! You won't need to download anything or go through any actual training cycles to build this. If you have any questions about the boundaries here, please ask me via the Discord!
+*note that the goal of this project is to use principles we have learned _in this class_ to develop this counting + prediction machine ... NOT going off to find a library where someone else has already done the work of a language model! You won't need to download anything, make any "neural network," or go through any actual training cycles to build this. If you have any questions about the boundaries here, please ask me via the Discord!
 
 Your output text does not need to be 100% sensible English (it probably will not be) - but how can you make choices that affect the "vibe" of the output? Creativity and any added features here will be rewarded!
 

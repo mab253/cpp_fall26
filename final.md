@@ -1,5 +1,11 @@
 # 💿 final project
 
+submission links:
+- 1️⃣ [Project choice form](https://airtable.com/appLDEvuelyDRoI2b/shrDO0BRXOKt7wGVR), due **Sun. Dec. 6th @ 11:59pm**
+- 2️⃣ [Final reflection + submission form](https://airtable.com/appLDEvuelyDRoI2b/shrvjS1tCvxNMT0E7), due **Sun. Dec. 20th @ 11:59pm**
+
+---
+
 For your final project in this class, you will code a C++ project from scratch. You have a few options for this assignment, and you'll need to choose 1 of the following:
 
 1. [🛡 Text-Based Adventure Game](#text-based-adventure-game)
